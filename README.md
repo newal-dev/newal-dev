@@ -6,6 +6,8 @@ I build websites and web apps for businesses and organizations: logins and dashb
 
 📫 **Have a project?** Email **newalelias71@gmail.com** or message me on [LinkedIn](https://www.linkedin.com/in/newal-mohammed1). Tell me what you need in a few lines and I'll reply with a plan and a quote.
 
+🌐 **Portfolio:** [newal-dev.github.io/newal-portfolio](https://newal-dev.github.io/newal-portfolio/)
+
 ---
 
 ## What I can build for you
