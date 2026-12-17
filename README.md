@@ -83,7 +83,7 @@ Role-based property listing platform with Admin, Owner and User roles. Built end
 - **Code:** [newal-dev/mini-property-listing-platform](https://github.com/newal-dev/mini-property-listing-platform)
 
 ### More
-* **EduTrack:** student management system with authentication, roles and CRUD ([Node.js version](https://github.com/newal-dev/edutrack-nodejs) · [PHP demo](https://student-management-web.kesug.com/login.php))
+* **EduTrack:** student management system with authentication, roles and CRUD ([live PHP demo](https://student-management-web.kesug.com/login.php))
 * **Todo App:** React and Express task manager with JWT authentication and protected routes
 
 ---
