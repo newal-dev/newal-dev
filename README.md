@@ -1,20 +1,31 @@
-# 👋 Hi, I'm Newal
+# Hi, I'm Newal
 
-**Full-Stack Developer · Moving into AI/ML Engineering** · Based in Ethiopia
+**Full-stack web developer · security-minded** · Based in Ethiopia · Open to freelance and remote work
 
-4th-year Computer Science student (3.94 GPA). I build role-based web systems that real people use, from a logistics company's internal operations platform to an accessible, multilingual job and sign-up plug-in that placed **Top 3 at the ALX Accessibility Hackathon**.
+I build websites and web apps for businesses and organizations: logins and dashboards, multiple languages (English, Amharic, Afaan Oromoo, Tigrinya), and privacy built in from the start. I'm a 4th-year Computer Science student (3.94 GPA) and I've built an internal operations system for a logistics company.
 
-Right now I'm deepening my backend skills and growing into **AI/ML engineering**.
+📫 **Have a project?** Email **newalelias71@gmail.com** or message me on [LinkedIn](https://www.linkedin.com/in/newal-mohammed1). Tell me what you need in a few lines and I'll reply with a plan and a quote.
+
+---
+
+## What I can build for you
+
+* **Business websites and landing pages:** mobile-friendly, fast on slow connections, in English, Amharic or other Ethiopian languages
+* **Web apps with logins and dashboards:** different roles (admin, staff, customer), records, invoices, file uploads, PDF export
+* **APIs and databases:** Node.js, Express, PostgreSQL, documented and tested
+* **Fixes and improvements to an existing site:** bugs, speed, accessibility (WCAG 2.2 AA) and a basic security check
 
 ---
 
 ## 💼 Experience
 
-**Reflect Logistics and Transport PLC**
+**Reflect Logistics and Transport PLC · Web developer**
 Helped design and build the company's internal operations system: a role-based platform (Boss, Operations, Secretary, Finance) for shipments, fleet, customers and finance.
 * Shipment lifecycle from request to payment, with a full audit history and invalid status changes rejected
 * Settlement invoices calculated server-side and checked against the company's real paper forms, with PDF export
 * Document uploads (IDs, licences, vehicle papers) and payment dispute lookup by plate number
+
+*Internal company system: code is private.*
 
 **ConDigital · AI Trainer**
 Recorded step-by-step demonstrations of real marketing workflows, used as training data to teach AI systems how to carry out those tasks.
@@ -23,14 +34,25 @@ Recorded step-by-step demonstrations of real marketing workflows, used as traini
 
 ## 🏆 Featured Projects
 
+### 🔹 Dimts: hidden, encrypted GBV support · BRUH-Enat Women's Tech Innovation Hackathon 2026
+**Team lead, full stack and pitch** (with Megdelawit Abrham, AI and voice, and Axumawit Hailay, design)
+
+To anyone else it's a working recipe site. Behind one button, a woman can say or tap what she needs, see real support services near her, and ask for a call-back at a safe time. Built around one question: *what if an abuser checks her phone?*
+* **Encrypted on her phone** before it is sent (ECDH P-256, AES-256-GCM): the server stores requests it cannot read
+* **Written threat model:** quick exit, no traces on the phone, a code that reveals nothing if she's forced to show it, no request logs, auto-delete after 30 days, and an honest list of what it can't protect against
+* Privacy claims are **tested**, not just promised: 67 automated tests, including browser tests that check nothing is stored and a database dump that holds no phone numbers
+* Voice-first in Amharic, four languages, and a **USSD** menu for basic phones
+
+**Tech:** Node.js, Express, SQLite, Web Crypto, Playwright, axe-core, GitHub Actions
+- **Live demo (synthetic data):** https://home-recipes-mqnp.onrender.com (press **Tips**)
+- **Code:** [newal-dev/dimts](https://github.com/newal-dev/dimts) · **Threat model:** [THREAT_MODEL.md](https://github.com/newal-dev/dimts/blob/main/docs/THREAT_MODEL.md)
+
 ### 🔹 Inclusive Access: accessible sign-up and job plug-in · Top 3, ALX Accessibility Hackathon
 Built with Team Pixel. A plug-in any website can add with two lines of code, offering accessible sign-up, job search and job applications, plus a form for employers to post jobs.
 * Works in **six languages**: English, አማርኛ, Afaan Oromoo, ትግርኛ, Soomaali and Sidaamu Afoo
 * Voice input and read-aloud on every step; full keyboard and screen-reader support (NVDA, TalkBack)
 * Web Component in Shadow DOM, so the host site's CSS can't break it
-* REST API with an OpenAPI spec, LTI 1.3 launch for learning platforms, schema.org job data
-* **150+ automated tests** (unit, voice, API and axe-core browser tests) run on every push
-* WCAG 2.2 AA accessibility report
+* **150+ automated tests** (unit, voice, API and axe-core browser tests) run on every push, plus a WCAG 2.2 AA report
 
 **Tech:** Node.js, Web Components, Docker, Playwright, axe-core, OpenAPI
 - **Live:** https://inclusive-access.onrender.com/site/savanna/pages/signup.html
@@ -39,27 +61,30 @@ Built with Team Pixel. A plug-in any website can add with two lines of code, off
 ### 🔹 Mini Multi-Tenant Property Listing Platform
 Role-based property listing platform with Admin, Owner and User roles. Built end-to-end and deployed live.
 * JWT auth with role-based access control enforced at the middleware, service and database level
-* Transactional property publishing (validated atomically via Prisma `$transaction`)
 * Cloudinary image upload with server-side type and size validation
-* Soft deletes, database-enforced unique constraints, pagination and filtering
+* Transactional publishing, soft deletes, database-enforced unique constraints, pagination and filtering
 * Server-side rendered public listings (Next.js) plus protected, role-specific dashboards
-* Optimistic UI updates with automatic rollback on failure
 
 **Tech:** Node.js, Express, Prisma, PostgreSQL, Next.js, TanStack Query, JWT, Cloudinary
 - **Live:** https://mini-property-listing-platform-khnu.vercel.app/
-- **API:** https://mini-property-listing-platform.onrender.com/api
-- **Docs:** in-repo technical decision document and Postman collection
+- **Code:** [newal-dev/mini-property-listing-platform](https://github.com/newal-dev/mini-property-listing-platform)
 
-### 🔹 Student Management System (EduTrack)
-Full-stack student record management system with authentication and CRUD.
+### More
+* **EduTrack:** student management system with authentication, roles and CRUD ([Node.js version](https://github.com/newal-dev/edutrack-nodejs) · [PHP demo](https://student-management-web.kesug.com/login.php))
+* **Todo App:** React and Express task manager with JWT authentication and protected routes
 
-**Tech:** PHP, MySQL, JavaScript, Bootstrap
-**Demo:** https://student-management-web.kesug.com/login.php
+---
 
-### 🔹 Todo App
-Full-stack task manager with JWT authentication, protected routes and personal to-do CRUD.
+## 🔐 Security
 
-**Tech:** Node.js, Express.js, React, PostgreSQL, JWT, bcryptjs, Express Validator
+I build security into the web work above, and I'm training toward a security role.
+
+**What I build in:** hashed passwords, permission checks on the server (not just hidden buttons), validated input and uploads, and secrets kept out of the code. When a project handles sensitive data, I write a threat model first, as in Dimts.
+
+**Learning path:**
+* 🟢 OverTheWire Bandit (Linux, SSH, permissions): in progress
+* ⚪ picoCTF and TryHackMe
+* ⚪ An entry-level security certification
 
 ---
 
@@ -71,31 +96,8 @@ Full-stack task manager with JWT authentication, protected routes and personal t
 
 **Backend:** Node.js, Express.js, Prisma ORM, REST APIs, OpenAPI
 
-**Databases:** PostgreSQL, MySQL, SQL Server
+**Databases:** PostgreSQL, MySQL, SQLite, SQL Server
 
-**Auth & Cloud:** JWT and bcrypt, Cloudinary, Vercel, Render, Neon
+**Security:** JWT and bcrypt, role-based access control, Web Crypto (ECDH, AES-GCM, PBKDF2), Content-Security-Policy, threat modelling
 
-**Testing & Tools:** Playwright, axe-core, Docker, GitHub Actions, Git, Postman, VS Code
-
----
-
-## 🧠 Currently Learning
-
-* Machine learning fundamentals and building applications on top of AI models
-* Data structures and algorithms
-* System design and production deployment
-
----
-
-## 📫 Connect With Me
-
-* LinkedIn: [linkedin.com/in/newal-mohammed1](https://www.linkedin.com/in/newal-mohammed1)
-* Email: newalelias71@gmail.com
-
----
-
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=newal-dev&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=newal-dev)
+**Cloud and tools:** Vercel, Render, Neon, Cloudinary, Docker, GitHub Actions, Playwright, axe-core, Postman, Git
