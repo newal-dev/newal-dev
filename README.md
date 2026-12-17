@@ -69,7 +69,7 @@ Built with Team Pixel. A plug-in any website can add with two lines of code, off
 
 **Tech:** Node.js, Web Components, Docker, Playwright, axe-core, OpenAPI
 - **Live:** https://inclusive-access.onrender.com/site/savanna/pages/signup.html
-- **Code:** [newal-dev/new-track1](https://github.com/newal-dev/new-track1)
+- **Code:** [newal-dev/inclusive-access](https://github.com/newal-dev/inclusive-access)
 
 ### 🔹 Mini Multi-Tenant Property Listing Platform
 Role-based property listing platform with Admin, Owner and User roles. Built end-to-end and deployed live.
