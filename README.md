@@ -2,7 +2,7 @@
 
 **Full-stack web developer · security-minded** · Based in Ethiopia · Open to freelance and remote work
 
-I build websites and web apps for businesses and organizations: logins and dashboards, multiple languages (English, Amharic, Afaan Oromoo, Tigrinya), and privacy built in from the start. I'm a 4th-year Computer Science student (3.94 GPA) and I've built an internal operations system for a logistics company.
+I build websites and web apps for businesses and organizations: logins and dashboards, multiple languages (English, Amharic, Afaan Oromoo, Tigrinya), and privacy built in from the start. I'm a 4th-year Computer Science student (3.94 GPA) and I've built a company website and an internal operations system for a logistics company.
 
 📫 **Have a project?** Email **newalelias71@gmail.com** or message me on [LinkedIn](https://www.linkedin.com/in/newal-mohammed1). Tell me what you need in a few lines and I'll reply with a plan and a quote.
 
@@ -15,17 +15,30 @@ I build websites and web apps for businesses and organizations: logins and dashb
 * **APIs and databases:** Node.js, Express, PostgreSQL, documented and tested
 * **Fixes and improvements to an existing site:** bugs, speed, accessibility (WCAG 2.2 AA) and a basic security check
 
+### Starting prices
+
+| What | Starting at | Usually ready in |
+|---|---|---|
+| Landing page (one page) | $300 | about 1 week |
+| Business website (up to 5 pages) | $500 | 2–3 weeks |
+| Web app with logins and dashboards | $1,500 | quoted per project |
+| Fixes and small changes | $20 / hour | |
+
+Every project gets a fixed quote before work starts. Prices go up with more pages, more languages or more features.
+
+**How I work:** I reply within 24 hours. You pay 50% to start and 50% before launch. Two rounds of changes are included, and you own the code and the site when it's paid for.
+
 ---
 
 ## 💼 Experience
 
 **Reflect Logistics and Transport PLC · Web developer**
-Helped design and build the company's internal operations system: a role-based platform (Boss, Operations, Secretary, Finance) for shipments, fleet, customers and finance.
+Built the company's public website, and helped design and build its internal operations system: a role-based platform (Boss, Operations, Secretary, Finance) for shipments, fleet, customers and finance.
 * Shipment lifecycle from request to payment, with a full audit history and invalid status changes rejected
 * Settlement invoices calculated server-side and checked against the company's real paper forms, with PDF export
 * Document uploads (IDs, licences, vehicle papers) and payment dispute lookup by plate number
 
-*Internal company system: code is private.*
+**Internal system tech:** Next.js, Node.js, Express, Prisma, PostgreSQL, Cloudinary · *private to the company, so its code isn't public*
 
 **ConDigital · AI Trainer**
 Recorded step-by-step demonstrations of real marketing workflows, used as training data to teach AI systems how to carry out those tasks.
@@ -82,7 +95,7 @@ I build security into the web work above, and I'm training toward a security rol
 **What I build in:** hashed passwords, permission checks on the server (not just hidden buttons), validated input and uploads, and secrets kept out of the code. When a project handles sensitive data, I write a threat model first, as in Dimts.
 
 **Learning path:**
-* 🟢 OverTheWire Bandit (Linux, SSH, permissions): in progress
+* 🟢 OverTheWire Bandit (Linux, SSH, permissions): Level 12/34, in progress
 * ⚪ picoCTF and TryHackMe
 * ⚪ An entry-level security certification
 
