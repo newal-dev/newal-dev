@@ -2,7 +2,7 @@
 
 **Full-stack web developer · security-minded** · Based in Ethiopia · Open to freelance and remote work
 
-I build websites and web apps for businesses and organizations: logins and dashboards, multiple languages (English, Amharic, Afaan Oromoo, Tigrinya), and privacy built in from the start. I'm a 4th-year Computer Science student (3.94 GPA) and I've built a company website and an internal operations system for a logistics company.
+I build websites and web apps for businesses and organizations: logins and dashboards, multiple languages (English, Amharic, Afaan Oromoo, Tigrinya), and privacy built in from the start. I'm a 4th-year Computer Science student (3.94 GPA) and during my internship at a logistics company I built its website and helped build its internal operations system.
 
 📫 **Have a project?** Email **newalelias71@gmail.com** or message me on [LinkedIn](https://www.linkedin.com/in/newal-mohammed1). Tell me what you need in a few lines and I'll reply with a plan and a quote.
 
@@ -32,7 +32,7 @@ Every project gets a fixed quote before work starts. Prices go up with more page
 
 ## 💼 Experience
 
-**Reflect Logistics and Transport PLC · Web developer**
+**Reflect Logistics and Transport PLC · Web Developer Intern**
 Built the company's public website, and helped design and build its internal operations system: a role-based platform (Boss, Operations, Secretary, Finance) for shipments, fleet, customers and finance.
 * Shipment lifecycle from request to payment, with a full audit history and invalid status changes rejected
 * Settlement invoices calculated server-side and checked against the company's real paper forms, with PDF export
