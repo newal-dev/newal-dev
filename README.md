@@ -81,7 +81,7 @@ Role-based property listing platform with Admin, Owner and User roles. Built end
 * Server-side rendered public listings (Next.js) plus protected, role-specific dashboards
 
 **Tech:** Node.js, Express, Prisma, PostgreSQL, Next.js, TanStack Query, JWT, Cloudinary
-- **Live:** https://mini-property-listing-platform-khnu.vercel.app/
+- **Live:** https://mini-property-listing-platform.vercel.app/
 - **Code:** [newal-dev/mini-property-listing-platform](https://github.com/newal-dev/mini-property-listing-platform)
 
 ### More
