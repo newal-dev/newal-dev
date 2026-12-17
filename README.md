@@ -19,10 +19,10 @@ I build websites and web apps for businesses and organizations: logins and dashb
 
 | What | Starting at | Usually ready in |
 |---|---|---|
-| Landing page (one page) | $300 | about 1 week |
-| Business website (up to 5 pages) | $500 | 2–3 weeks |
-| Web app with logins and dashboards | $1,500 | quoted per project |
-| Fixes and small changes | $20 / hour | |
+| Landing page (one page) | $100 | about 1 week |
+| Business website (up to 5 pages) | $250 | 2–3 weeks |
+| Web app with logins and dashboards | $600 | quoted per project |
+| Fixes and small changes | $10 / hour | |
 
 Every project gets a fixed quote before work starts. Prices go up with more pages, more languages or more features.
 
